@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Montserrat", sans-serif;
+}
+
+.container {
+    padding: 10px 101.5px;
+}
+
+a {
+    text-decoration: none;
+    color: #000000;
+
+
+}
+
+
+
+
+
+/* Content-Links */
+.content-link {
+    background-color: #658161;
+    padding: 20px 101.500px 20px 351.500px;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+}
+
+.content-link li {
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 0 20px;
+}
+
+
+.content-link li a {
+    color: white;
+    text-decoration: none;
+
+
+}
+
+.content-link li a svg {
+    color: white;
+}
+
+.content-link .social-links {
+    gap: 2rem;
+}
+
+
+
+
+
+/* Header */
+header .container {
+    padding-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+header .container .logo-1 {
+    width: 154px;
+}
+
+
+
+header .container .logo-1 img {
+    width: 100%;
+}
+
+header .container .menu-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 1rem;
+
+}
+
+header .container .menu-links li a {
+    color: #000000;
+    font-weight: 600;
+
+}
+
+/* hover يعني الصفحه اللي واقف عليها بالماوس تديني انميشن معين */
+
+header .container .menu-links li a:hover {
+    border-bottom: 2px solid #b6ccb2;
+    color: #658161;
+}
+
+/* active يعني الصفحه اللي واقف عندهه تاخد لون معين */
+
+header .container .menu-links li .active {
+    color: #658161;
+    border-bottom: 2px solid #4c6349;
+
+}
+
+header .hero {
+    width: 100%;
+    height: 427px;
+    background-image: url(../images/logo-hero);
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+header .hero h1 {
+    color: white;
+    font-size: 60px;
+    font-weight: 700;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+
+}
+
+/* section-1 */
+
+header .h1 {
+    text-align: center;
+    margin: 2rem 0;
+    font-weight: 400;
+}
+
+.section-1 {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+header .section-1 {
+    padding: 0 101.5px;
+
+}
+
+.section-1 .img-p-1 {
+    width: 47%;
+}
+
+.section-1 .img-p-2 {
+    width: 47%;
+}
+
+.section-1 .img-p-1 .img-1-1 img {
+    width: 100%;
+    border-radius: 10px;
+
+}
+
+.section-1 .img-p-2 .img-1-2 img {
+    width: 100%;
+    border-radius: 10px;
+
+}
+
+.section-1 .img-p-1 .img-1-1 h1 {
+    padding: 1rem 0;
+}
+
+.section-1 .img-p-2 .img-1-2 h1 {
+    padding: 1rem 0;
+}
+
+
+
+/*.section-2*/
+
+header .section-2 {
+    padding: 2rem 101.5px 0 101.5px;
+
+}
